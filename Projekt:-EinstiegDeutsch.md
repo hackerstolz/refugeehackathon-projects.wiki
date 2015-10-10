@@ -18,7 +18,7 @@ unbekannt
 #### Wir brauchen/ Wir suchen:
 unbekannt
 #### Ähnliche Projekte:
-Dank Initiativen wie Freifunk gibt’s auch mehr und mehr kostenloses WLAN in den Unterkünften
+* Refugeephrasebook
 
 #### Details:
 Wie wir nun wissen, haben die meisten Flüchtlinge ein Smartphone. Dank Initiativen wie Freifunk gibt’s auch mehr und mehr kostenloses WLAN in den Unterkünften. Leider müssen Flüchtlinge sehr viel Zeit mit Warten verbringen, bevor die offiziellen Integrationsmöglichkeiten überhaupt in greifbare Nähe kommen. Wie wäre es also mit einer kostenlosen App, die nicht einfach nur ein Wörterbuch, sondern gleich einen speziellen Einsteiger-Sprachkurs für Flüchtlinge bietet?
