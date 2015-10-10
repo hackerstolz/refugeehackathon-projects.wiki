@@ -7,7 +7,7 @@ Warum können geflüchtete Menschen in Deutschland nicht einfach in WGs (oder an
 #### Webseite: 
 [fluechtlinge-willkommen.de](http://www.fluechtlinge-willkommen.de/)
 #### Codeverwaltung: 
-Github / Bitbucket.. URL
+unbekannt
 #### Kommunikation:
 Link zum Verwendeten Kommunikationstool, z.B. Slack Team, IRC Channel
 #### Technologie: 
