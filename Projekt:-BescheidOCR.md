@@ -1,4 +1,4 @@
-# Name: Projektname
+# Name: BescheidOCR
 ##### Labels: Übersetzung // Dokumente
 #### Status: Idee
 #### Beschreibung:
