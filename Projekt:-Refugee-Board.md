@@ -1,4 +1,4 @@
-# Name: Projektname
+# Name: Refugee Board
 ##### Labels: Suche/Finde // Hilfsangebote // Kommunikation
 #### Status: Gestartet 
 #### Beschreibung:
