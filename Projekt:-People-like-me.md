@@ -17,7 +17,11 @@ unbekannt
 #### Wir brauchen/ Wir suchen:
 unbekannt
 #### Ähnliche Projekte:
-*[HelpMatcher](https://github.com/hackerstolz/refugeehackathon-projects/wiki/Projekt:-HelpMatcher)
+ Eine Abgrenzung der Projekte ist [hier](http://refugeehackathon.de/en/projekte/donationmatcher/) ganz gut beschrieben.
+* [helphelp²](https://github.com/hackerstolz/refugeehackathon-projects/wiki/Projekt:-helphelp2)
+* [ichhelfe.jetzt](https://github.com/hackerstolz/refugeehackathon-projects/wiki/Projekt:-ichhelfe.jetzt)
+* [Messehallen in Hamburg](https://github.com/hackerstolz/refugeehackathon-projects/wiki/Projekt:-Messehallen-in-Hamburg)
+* [HelpMatcher](https://github.com/hackerstolz/refugeehackathon-projects/wiki/Projekt:-HelpMatcher)
 
 #### Details:
 [hier -> FAQ](http://peoplelikeme.hr.de/)
