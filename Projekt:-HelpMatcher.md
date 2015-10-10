@@ -18,11 +18,12 @@ unbekannt
 unbekannt 
 
 #### Ähnliche Projekte:
-Die Projekte und eine Abgrenzung sind auf der unter Details genannten Seite gut beschrieben.
+Eine Abgrenzung der Projekte ist [hier](http://refugeehackathon.de/en/projekte/donationmatcher/)ganz gut beschrieben.
 * [helphelp²](https://github.com/hackerstolz/refugeehackathon-projects/wiki/Projekt:-helphelp2)
 * [ichhelfe.jetzt](https://github.com/hackerstolz/refugeehackathon-projects/wiki/Projekt:-ichhelfe.jetzt)
-* People like me
-* Messehallen in Hamburg
+* [People like me](https://github.com/hackerstolz/refugeehackathon-projects/wiki/Projekt:-People-like-me)
+* [Messehallen in Hamburg](https://github.com/hackerstolz/refugeehackathon-projects/wiki/Projekt:-Messehallen-in-Hamburg)
+
 
 #### Details:
 [http://refugeehackathon.de/en/projekte/donationmatcher/](http://refugeehackathon.de/en/projekte/donationmatcher/)
