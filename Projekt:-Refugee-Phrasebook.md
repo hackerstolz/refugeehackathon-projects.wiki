@@ -17,7 +17,12 @@ info@refugeephrasebook.de
 
 [Mailing list](https://docs.google.com/forms/d/1dl6Jx87NxN5JyhkE7smtWi7DzOtKWGmIiVxFvR-zTNY/viewform)
 #### Wir brauchen/ Wir suchen:
-unbekannt
+You can contribute to the project with expertise in:
+* a given language
+* technical knowledge
+to find better ways to collect / collate / distribute the data coordination with local initiatives, to select appropriate languages and phrases.
+
+
 #### Ähnliche Projekte:
 unbekannt
 
