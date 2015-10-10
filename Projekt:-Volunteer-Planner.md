@@ -1,5 +1,5 @@
 # Name: Volunteer Planner
-##### Labels: Suche/Finde
+##### Labels: Suche/Finde // Freiwilligen-Dienste
 #### Status: Gestartet 
 #### Beschreibung:
 Voluntee-planner ist eine Plattform zur Organisation von Freiwilligen-Diensten. 
