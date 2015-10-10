@@ -13,7 +13,7 @@ unbekannt
 #### Technologie: 
 unbekannt
 #### Ansprechpartner:
-Erster Ansprechpartner / Projektleiter; Name, E-Mail, Telefonnummer..
+RÜDIGER TROST; TEL 089 787 467 2034; HELPHELP@RUEDIGER-TROST.COM
 #### Wir brauchen/ Wir suchen:
 unbekannt
 #### Ähnliche Projekte:
