@@ -15,6 +15,7 @@ unbekannt
 #### Ansprechpartner:
 kontakt@workeer.de;
 David Jacob, Twitter: @jaco
+
 Philipp Kühn, Twitter: @philippkuehn
 #### Wir brauchen/ Wir suchen:
 1. Eine priorisierte Liste,
