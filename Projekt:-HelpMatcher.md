@@ -1,5 +1,5 @@
 # Name: HelpMatcher
-##### Labels:
+##### Labels: Suche/Finde // Sachmittelbedarfe
 #### Status: Idee 
 #### Beschreibung:
 Ein Portal, das die Sachmittelbedarfe von dezentral organisierten, freiwilligen Initiativen mit der großen Spendenbereitschaft der Bevölkerung zusammenbringt, indem es Bedarfe durch „Vernetzung“ bündeln kann, koordinierte Kommunikation ermöglicht und zur Koordination der Spendenaufrufe eng in soziale Netzwerke integriert ist.
