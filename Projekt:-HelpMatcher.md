@@ -20,7 +20,7 @@ unbekannt
 #### Ähnliche Projekte:
 Die Projekte und eine Abgrenzung sind auf der unter Details genannten Seite gut beschrieben.
 * helphelp²
-* ichhelfe.jetzt
+* [ichhelfe.jetzt](https://github.com/hackerstolz/refugeehackathon-projects/wiki/Projekt:-ichhelfe.jetzt)
 * People like me
 * Messehallen in Hamburg
 
