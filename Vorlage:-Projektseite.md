@@ -9,6 +9,10 @@ Inhalt, Ziele, Vorgehen
 URL zur Projektwebseite
 #### Codeverwaltung: 
 Github / Bitbucket.. URL
+#### Kommunikation:
+Link zum Verwendeten Kommunikationstool, z.B. Slack Team, IRC Channel
+#### Technologie: 
+Verwendete Programmiersrpache, Frameworks... 
 
 #### Wir brauchen/ Wir suchen:
 1. Eine priorisierte Liste,
