@@ -18,7 +18,7 @@ unbekannt
 unbekannt 
 
 #### Ähnliche Projekte:
-Eine Abgrenzung der Projekte ist [hier](http://refugeehackathon.de/en/projekte/donationmatcher/)ganz gut beschrieben.
+Eine Abgrenzung der Projekte ist [hier](http://refugeehackathon.de/en/projekte/donationmatcher/) ganz gut beschrieben.
 * [helphelp²](https://github.com/hackerstolz/refugeehackathon-projects/wiki/Projekt:-helphelp2)
 * [ichhelfe.jetzt](https://github.com/hackerstolz/refugeehackathon-projects/wiki/Projekt:-ichhelfe.jetzt)
 * [People like me](https://github.com/hackerstolz/refugeehackathon-projects/wiki/Projekt:-People-like-me)
