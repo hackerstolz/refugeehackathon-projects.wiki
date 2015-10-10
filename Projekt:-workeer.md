@@ -19,9 +19,7 @@ David Jacob, Twitter: @jaco
 
 Philipp Kühn, Twitter: @philippkuehn
 #### Wir brauchen/ Wir suchen:
-1. Eine priorisierte Liste,
-1. wie das Projekt unterstützt werden kann
-1. z.B. Programmierer / Designer / Projektleiter / Inhalt (Daten einpflegen)....
+unbekannt
 #### Ähnliche Projekte:
 unbekannt
 
