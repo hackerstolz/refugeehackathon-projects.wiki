@@ -1,5 +1,5 @@
 # Name: EinstiegDeutsch
-##### Labels: Deutsch lernen // App
+##### Labels: Deutsch Lernen // App
 #### Status: Idee
 #### Beschreibung:
 Eine App, die nicht einfach nur ein Wörterbuch, sondern gleich einen speziellen Einsteiger-Sprachkurs für Flüchtlinge bietet.
