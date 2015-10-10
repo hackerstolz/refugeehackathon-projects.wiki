@@ -17,7 +17,7 @@ unbekannt
 #### Wir brauchen/ Wir suchen:
 unbekannt
 #### Ähnliche Projekte:
-* [Refunite](https://refunite.org/)
+* [Refunite](https://github.com/hackerstolz/refugeehackathon-projects/wiki/Projekt:-Refunite)
 
 #### Details:
  siehe [familylinks.icrc.org/europe/en/Pages/Home](http://familylinks.icrc.org/europe/en/Pages/Home.aspx)
