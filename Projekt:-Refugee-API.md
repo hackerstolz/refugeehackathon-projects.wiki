@@ -19,6 +19,7 @@ Norman Weisenburger; norman.weisenburger@hackerstolz.de
 #### Wir brauchen/ Wir suchen:
 1. Entwickler die Lust haben an der Idee mitzuarbeiten
 1. Unterstützer, die andere Projekte/Projektinitiatoren anfragen und nach einem API / Datenbankzugang fragen
+
 #### Ähnliche Projekte:
 unbekannt
 
