@@ -15,5 +15,5 @@ https://docs.google.com/spreadsheets/d/10yDf7VWXu89D4wdErI1HZp73p4GLHhNVebzRNfaH
 Others:
 
 * https://www.facebook.com/groups/Techfugees/
-
 * https://www.facebook.com/groups/nerds4refugees/
+* http://refugeewiki.org/en/Main_Page
