@@ -21,9 +21,9 @@ E-Mail: kontakt@potsdamer-toleranzedikt.de
 
 #### Ähnliche Projekte:
 * [helphelp²](./Projekt:-helphelp2)
-* [ichhelfe.jetzt](https://github.com/hackerstolz/refugeehackathon-projects/wiki/Projekt:-ichhelfe.jetzt)
-* [People like me](https://github.com/hackerstolz/refugeehackathon-projects/wiki/Projekt:-People-like-me)
-* [Messehallen in Hamburg](https://github.com/hackerstolz/refugeehackathon-projects/wiki/Projekt:-Messehallen-in-
+* [ichhelfe.jetzt](./Projekt:-ichhelfe.jetzt)
+* [People like me](./Projekt:-People-like-me)
+* [Messehallen in Hamburg](./Projekt:-Messehallen-in-Hamburg)
 
 #### Details:
  http://helpto.de/de/fragen-und-fakten
