@@ -3,6 +3,7 @@ Dieses Wiki ist als Vorbereitung für den [refugeehackathon Refugee{Hacks}](http
 Das Wiki hat das Ziel dem Veranstalter als auch den Teilnehmern einen Überblick über existierende Projekte und Ideen zu verschaffen.
 
 Die Projektseiten findet man rechts im Menü. Es kann auch nach Projektnamen gesucht werden.
+Neue Projekte sollten auf Basis der [Vorlagenseite](./!Vorlage:-Projektseite) angelegt werden.
 
 Projekte auf den folgenden Seiten wurden übernommen/zusammengefasst:
 
