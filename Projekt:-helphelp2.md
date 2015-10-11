@@ -11,7 +11,7 @@ unbekannt
 #### Kommunikation:
 unbekannt
 #### Technologie: 
-unbekannt
+Android, PHP
 #### Ansprechpartner:
 RÜDIGER TROST; TEL 089 787 467 2034; HELPHELP@RUEDIGER-TROST.COM
 #### Wir brauchen/ Wir suchen:
