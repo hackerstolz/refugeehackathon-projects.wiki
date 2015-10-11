@@ -18,10 +18,10 @@ RÜDIGER TROST; TEL 089 787 467 2034; HELPHELP@RUEDIGER-TROST.COM
 unbekannt
 #### Ähnliche Projekte:
  Eine Abgrenzung der Projekte ist [hier](http://refugeehackathon.de/en/projekte/donationmatcher/) ganz gut beschrieben.
-* [ichhelfe.jetzt](https://github.com/hackerstolz/refugeehackathon-projects/wiki/Projekt:-ichhelfe.jetzt)
-* [People like me](https://github.com/hackerstolz/refugeehackathon-projects/wiki/Projekt:-People-like-me)
-* [Messehallen in Hamburg](https://github.com/hackerstolz/refugeehackathon-projects/wiki/Projekt:-Messehallen-in-Hamburg)
-* [HelpMatcher](https://github.com/hackerstolz/refugeehackathon-projects/wiki/Projekt:-HelpMatcher)
+* [ichhelfe.jetzt](./Projekt:-ichhelfe.jetzt)
+* [People like me](./Projekt:-People-like-me)
+* [Messehallen in Hamburg](./Projekt:-Messehallen-in-Hamburg)
+* [HelpMatcher](./Projekt:-HelpMatcher)
 
 #### Details:
 [helphelp2.com](https://helphelp2.com/) -> Idee
