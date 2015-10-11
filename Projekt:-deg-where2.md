@@ -5,10 +5,6 @@
 Unsere WebApp liefert Ihnen Informationen zu Ämtern, Beratungsstellen, Ärzten, Freizeitangeboten, usw. im Raum Deggendorf.
 
 #### Webseite: 
-Sonja Würf,
-
-André Ulrich
-
 [deg-where2.de](http://www.deg-where2.de/)
 #### Codeverwaltung: 
 unbekannt
@@ -17,6 +13,9 @@ unbekannt
 #### Technologie: 
 unbekannt
 #### Ansprechpartner:
+Sonja Würf,
+
+André Ulrich
 
 [hier](http://www.deg-where2.de/service/kontakt/?lang=de%22)
 #### Wir brauchen/ Wir suchen:
