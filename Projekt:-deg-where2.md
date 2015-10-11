@@ -21,7 +21,7 @@ André Ulrich
 #### Wir brauchen/ Wir suchen:
 unbekannt
 #### Ähnliche Projekte:
-*[Welcome-App](./Projekt:-Welcome-App)
+* [Welcome-App](./Projekt:-Welcome-App)
 
 #### Details:
 Deg-where2.de ist im Rahmen der fair future Projektreihe am Robert-Koch-Gymnasium in Deggendorf entstanden. Fair future steht für: Solidarität, Nachhaltigkeit und Vernetzung. Informieren Sie sich gerne auf der Projekthomepage [www.roko-fairfuture.de](www.roko-fairfuture.de) über bereits erarbeitete Ergebnisse zum Thema CO2 sparen und nachhaltige Einkaufsmöglichkeiten in Deggendorf.
