@@ -26,3 +26,4 @@ organisieren:
 * Konkretere Informationen über mögliche Unterstützung durch Hackathon Teilnehmer einpflegen 
 * Abschnitt "Labels" aktualisieren und verfeinern. 
 * Labels analysieren und bereits hier auf der Startseite Kategorien von Projekten beschreiben, bzw. ähnliche/sich überschneidende Projekte direkt herausstellen, um Doppelarbeit zu vermeiden
+* Projekte aktuell halten
