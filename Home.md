@@ -13,4 +13,6 @@ http://www.sammla.com/s/806e80238e
 
 Others:
 
-https://www.facebook.com/groups/Techfugees/
+* https://www.facebook.com/groups/Techfugees/
+
+* https://www.facebook.com/groups/nerds4refugees/
