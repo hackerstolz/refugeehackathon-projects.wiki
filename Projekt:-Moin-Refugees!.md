@@ -1,5 +1,5 @@
 # Name: Moin Refugees!
-##### Labels:
+##### Labels: Kommunikation // Information
 #### Status: Idee // Team Gefunden // Gestartet 
 #### Beschreibung:
 Help refugees and helpers communicate via the iPhone app and let 3rd parties donate to the helpers and retrieve neutral information and media.
