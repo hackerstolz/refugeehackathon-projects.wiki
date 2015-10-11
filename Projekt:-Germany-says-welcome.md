@@ -10,7 +10,7 @@ unbekannt
 #### Kommunikation:
 unbekannt
 #### Technologie: 
-Verwendete Programmiersrpache, Frameworks... 
+Weblanguages // Android Framework // Java 
 #### Ansprechpartner:
 info@germany-says-welcome.de
 
