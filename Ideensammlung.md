@@ -31,3 +31,5 @@ Ideensammlung von noch nicht strukturierten Projekten:
 * Hilfe suchen, Hilfe anbieten. Zu bestimmten Themenbereichen (Gesundheit, Alltag, Aktivitäten) kann Hilfe angeboten (meist Einheimische) oder danach gefragt werden (Geflüchtete) (Lisa)
 
 * Eine App mit der man eigene skills mit skills von Flüchtlingen abgleichen kann. (Jürgen W.)
+
+* Hey, ich hab da mal ne Frage. Ich arbeite seit kurzem in einer Erstaufnahmeeinrichtung mit mehr als 300 Flüchtlingen. Da die Menschen ständig kommen und gehen, kommen wir bei der Registrierung mit Exel an unsere Grenzen. Gibt es evtl schon ein Computerprogramm für so große Einrichtungen, das die Aktualisierung der aktuellen Bewohner leichter macht? (Nadja https://www.facebook.com/groups/nerds4refugees/permalink/1486461135015786/)
