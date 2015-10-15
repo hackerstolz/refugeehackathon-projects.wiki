@@ -19,6 +19,7 @@ Erster Ansprechpartner Tina Schaefer [hier](http://app.homesforrefugees.de/pages
 #### Wir brauchen/ Wir suchen:
 1. Pressekontakte
 2. Kontakte zu Ämtern und Initiativen
+3. Übersetzer
 
 #### Ähnliche Projekte:
 [Fluechtlingswohnungen; lokale Initiative Leipzig](http://www.fluechtlingswohnungen.org)
