@@ -29,7 +29,7 @@ Martin, piratenmartin2012@gmail.com
 - in neuem Level kommen jeweils x neue Vokabeln hinzu -> viele Level
 - je öfter Vokabeln richtig übersetzt umso seltener werden sie aufgerufen
 - je höher im Level umso mehr Punkte kann Hero erspielen
-Erweiterungen: 
+#### Erweiterungen:
 - Spiel erhält inGame Rewards (Meilensteine etc.)
 - Bestenliste 
 - Combatmodus mit Freunden mit gleichem Vokabular etc (wer hat nach 20 Minuten spielen mehr Punkte - live Punktestand von Gegnersehen)
