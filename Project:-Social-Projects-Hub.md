@@ -16,8 +16,8 @@ Link zum Verwendeten Kommunikationstool, z.B. Slack Team, IRC Channel
 Ruby-on-Rails 
 
 #### Contact:
-Isa (mohr.iam@gmail.com)
-Michael (michael@sprauer.net)
+* Isa (mohr.iam@gmail.com)
+* Michael (michael@sprauer.net)
 
 #### What we need:
 1. UI/Web-Designers
