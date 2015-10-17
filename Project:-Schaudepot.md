@@ -1,4 +1,4 @@
-# Name: Schaudepot
+# Schaudepot
 ##### Labels: Integration, monitors, local news, local events, informal learning, Heidelberg Kirchheim
 #### Status: Planning
 #### Description:
@@ -10,13 +10,13 @@ The sources are being currently developed and is open for collaborators.
 
 #### Website: 
 http://www.cordial-commons.org
-#### Codeverwaltung: 
+#### Code: 
 https://github.com/BrackCurly/schaudepot
-#### Kommunikation:
+#### Communication:
 https://refugeehacks.slack.com/messages/schaudepot/
-#### Technologie: 
+#### Technology: 
 .Net, MsSQL, HTML, ReactJS, Raspberry Pi, Raspbian
-#### Ansprechpartner:
+#### Contact:
 Cordial Commons - Die Bürgerbeteiligungsplattform.
 Waldhofer Straße 100, 69123 Heidelberg
 SRH Gründerinstitut, Büro Nr. 2.058
@@ -30,4 +30,4 @@ info@cordial-commons.org
 work in progress
 
 #### Details:
- Weitere Details; Beliebig lang!
+work in progress
