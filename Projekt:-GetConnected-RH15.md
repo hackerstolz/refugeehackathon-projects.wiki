@@ -22,16 +22,18 @@ https://github.com/bahrmichael/getconnected
 ##Technologie:
 * Node.js
 * AngularJS
+* Twitter Bootstrap
 * MongoDB
+* Spaß
 
 ##Ansprechpartner:
-Florian, Lukas, Daniel, Lisa, Michael
+Florian (florian.nowack@gmx.de), Lukas, Daniel, Lisa, Michael
 
 ##Wir brauchen/ Wir suchen:
--
+* Frontend-Entwickler
 
 ##Details:
-**1) eine Registrierung ist notwendig, Angaben wären:**
+**1) eine Registrierung ist notwendig, Angaben sind:**
 * Name (Nickname, Vorname, etc.)
 * Hobbies (3 Hauptgebiete z.B. Sport, Essen/Trinken und Lesen/Quatschen)
 * Alter *optional
