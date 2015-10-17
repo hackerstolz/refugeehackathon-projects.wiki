@@ -1,6 +1,6 @@
-# Name: Projektname
-##### Labels:
-#### Status: Idee // Team Gefunden // Gestartet 
+# Name: Schaudepot
+##### Labels: Integration, monitors, local news, local events
+#### Status: Gestartet 
 #### Beschreibung:
 Eine kurze Beschreibung des Projekts.
 Inhalt, Ziele, Vorgehen
