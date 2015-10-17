@@ -1,5 +1,5 @@
 # Name: Nice To Meet You App
-##### Labels: -
+##### Labels: Event App
 #### Status: Team gefunden, Konzept und Logo erstellt, Entwicklung des Prototyps begonnen 
 #### Beschreibung: 
 Eine kurze Beschreibung des Projekts.
