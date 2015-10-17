@@ -1,34 +1,34 @@
-#Name: 
+##Name: 
 GetConnected
 
-#Labels: 
+##Labels: 
 Community, Hobby, Freizeit
 
-#Status: 
+##Status: 
 Idee
 
-#Beschreibung:
+##Beschreibung:
 Wir entwickeln eine Plattform/App, auf der Locals und Refugees mithilfe einer "GPS-Distanzfunktion" die Leute in ihrer unmittelbaren Nähe kontaktieren können, mit denen sie sich zum Beispiel für gemeinsame Hobbies treffen können.
 
-#Webseite:
+##Webseite:
 ---
 
-#Codeverwaltung:
+##Codeverwaltung:
 ---
 
-#Kommunikation:
+##Kommunikation:
 ---
 
-#Technologie:
+##Technologie:
 ---
 
-#Ansprechpartner:
+##Ansprechpartner:
 Florian, Lukas, Daniel, Lisa, Michael
 
-#Wir brauchen/ Wir suchen:
+##Wir brauchen/ Wir suchen:
 ---
 
-#Details:
+##Details:
 **1)eine Registrierung ist notwendig, Angaben wären:**
 * Name (Nickname, Vorname, etc.)
 * Hobbies (3 Hauptgebiete z.B. Sport, Essen/Trinken und Lesen/Quatschen)
@@ -57,7 +57,7 @@ etc....
 Man kann Kommentare zu Leuten schreiben (wie "cooler Typ, weil...")
 
 
-# Im Folgenden werden die einzelnen Fenster beschrieben:
+## Im Folgenden werden die einzelnen Fenster beschrieben:
 
 **Landing Page:**
 * Menüleiste mit der Auswahl: Favoriten, Nachrichten, Einstellungen, Online/Offline
