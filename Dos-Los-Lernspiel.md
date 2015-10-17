@@ -3,6 +3,7 @@
 #### Status: Gestartet 
 #### Beschreibung:
 Multiple-Choice Übersetzungsspiel auf Grundlage eines Einführungskurses Deutsch (ca 1600 Vokabeln)
+
 Ziel: extrinsische Motivation durch Spiel erhöhen, da einfaches Online-Lernen schnell monoton wird
 #### Webseite: 
 www.dos-los.com
@@ -18,6 +19,7 @@ Martin, piratenmartin2012@gmail.com
 1. Frontend Entwickler
 2. Designer
 3. Entwickler
+
 #### Ähnliche Projekte:
 \#germanforrefugees
 #### Details:
