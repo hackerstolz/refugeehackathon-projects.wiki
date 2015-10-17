@@ -1,5 +1,5 @@
 # Name: Schaudepot
-##### Labels: Integration, monitors, local news, local events
+##### Labels: Integration, monitors, local news, local events, informal learning, Heidelberg Kirchheim
 #### Status: Planning
 #### Description:
 Schaudepot is a communication channel which connects local citizens, and engages them with social projects within their community. In a innovative way through monitors in points of interest (POI) - from bus stations, sights and stores - that announce events, projects, campaigns and news on the local community - by using the process of informal learning. 
