@@ -3,6 +3,11 @@
 #### Status: Started 
 #### Description:
 We provide a landing page integrating multiple IT-solutions to help refugees as well as social entrepreneurs to find support and networking partners on one platform.  
+One Database containing social projects can be viewed from 4 different angles: 
+ * Refugees seeking Apps/Services
+ * Entrepreneurs seeking Support for their ideas
+ * Volunteers offers their abilities/time/money/...
+ * Town Administration choosing/supporting/using/implementing the projects
 
 #### Website: 
 tbd
