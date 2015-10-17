@@ -1,4 +1,4 @@
-# Schaudepot
+# Schaudepots
 ##### Labels: Integration, monitors, local news, local events, informal learning, Heidelberg Kirchheim
 #### Status: Planning
 #### Description:
