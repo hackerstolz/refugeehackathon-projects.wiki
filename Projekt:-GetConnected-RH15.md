@@ -5,25 +5,25 @@ GetConnected
 Community, Hobby, Freizeit
 
 ##Status: 
-Idee
+Ein Prototyp des Frontends wurde mit AngularJS als Webapplikation umgesetzt. Darüber hinaus existiert prototypisch ein Node.js-Backend mit MongoDB-Datenbank. Auf beiden Seiten fehlen noch essentielle Features wie User-Registrierung, GPS-Ortung etc. Darüber hinaus sollte die Webapplikation schließlich auch noch z.B. via Apache Cordova als Mobile App zur Verfügung gestellt werden.
 
 ##Beschreibung:
 Wir entwickeln eine Plattform/App, auf der Locals und Refugees mithilfe einer "GPS-Distanzfunktion" die Leute in ihrer unmittelbaren Nähe kontaktieren können, mit denen sie sich zum Beispiel für gemeinsame Hobbies treffen können.
 
 ##Webseite:
--
+**TODO**
 
 ##Codeverwaltung:
 https://github.com/bahrmichael/getconnected
 
 ##Kommunikation:
--
+https://refugeehacks.slack.com/messages/getconnected/
 
 ##Technologie:
 * Node.js
 * AngularJS
 * Twitter Bootstrap
-* MongoDB
+* MongoDB (mongoose)
 * Spaß
 
 ##Ansprechpartner:
@@ -31,6 +31,7 @@ Florian (florian.nowack@gmx.de), Lukas, Daniel, Lisa, Michael
 
 ##Wir brauchen/ Wir suchen:
 * Frontend-Entwickler
+* Backend-Entwickler (MongoDB / Node.js)
 
 ##Details:
 **1) eine Registrierung ist notwendig, Angaben sind:**
