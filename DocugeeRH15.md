@@ -1,4 +1,4 @@
-# Docugee
+# DocugeeRH15
 
 #### Status: 
 Prototyp steht, UI steht, Bildverarbeitung fehlt, Verwaltung von neuen Inhalten fehlt  
