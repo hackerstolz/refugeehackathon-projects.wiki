@@ -3,7 +3,7 @@
 #### Status: 
 Prototyp steht, UI steht, Bildverarbeitung fehlt, Verwaltung von neuen Inhalten fehlt  
 #### Beschreibung:
-Docugee ist eine App die geflüchteten Menschen im Asylverfahren das Verständnis der Briefe vom Bundesamt für Migration o.ä. erleichtern bzw. ermöglichen soll. 
+Docugee ist eine App die geflüchteten Menschen im Asylverfahren das Verständnis der Briefe vom Bundesamt für Migration o.ä. (z.B. Jobcenter) erleichtern bzw. ermöglichen soll. 
 
 Dabei wird das Dokument via Smartphone fotografiert, anonymisiert, in echten Text umgewandelt und auf eine Datenbank hochgeladen. 
 Dort wird das Dokument mit Bereits vorhandenen Dokumenten verglichen. Bei einem Treffer wird der Person die dazu Vorhanden Diskussion angezeigt (bestenfalls mit Handlungsanweisung). 
