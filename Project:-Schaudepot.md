@@ -26,6 +26,7 @@ info@cordial-commons.org
 2. Partners for Points of Interests
 3. Associations and local communities that what to engage in this project
 4. Funding
+
 #### Similar projects:
 work in progress
 
