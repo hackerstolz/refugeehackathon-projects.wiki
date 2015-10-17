@@ -6,11 +6,12 @@ We provide a landing page integrating multiple IT-solutions to help refugees as 
 
 #### Website: 
 tbd
+
 #### Codemanagement: 
 [Github](https://github.com/MichaelSp/SocialProjectsHub)
 
 #### Communication:
-Link zum Verwendeten Kommunikationstool, z.B. Slack Team, IRC Channel
+[Slack: refugeehacks](https://refugeehacks.slack.com/messages/social-project-hub/)
 
 #### Technology: 
 Ruby-on-Rails 
@@ -20,8 +21,9 @@ Ruby-on-Rails
 * Michael (michael@sprauer.net)
 
 #### What we need:
-1. UI/Web-Designers
-2. Further Social Enterprise project leaders 
+1. UI/Web-Designers!
+2. Coder
+3. Further Social Enterprise project leaders 
 
 #### Similar projects:
 none
@@ -31,6 +33,6 @@ The following partners will be integrated in a first step:
 * [World Brain](http://worldbrain.org)
 * [Project Together](http://projecttogether.org)
 * [4onemankind](http://4onemankind.org)
-* [Each1Teach1](http://)
-* [Ummii](http://)
-* [Codefortheplanet](http://)
+* [Each1Teach1](http://each1teach1.de/de/)
+* [Ummii](http://www.ummii.com/)
+* [Codefortheplanet](http://www.codefortheplanet.org/)
