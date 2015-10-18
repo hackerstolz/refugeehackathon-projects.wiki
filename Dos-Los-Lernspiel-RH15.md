@@ -3,7 +3,7 @@
 #### Status: Gestartet 
 #### Beschreibung:
 Multiple-Choice Übersetzungsspiel auf Grundlage eines Einführungskurses Deutsch (ca 3200 Vokabeln und Sätze)
-Spieler 
+
 Ziel: gamification des Online-Lernens - möglichst viel inGame Lernmotivation
 #### Webseite: 
 www.dos-los.com
