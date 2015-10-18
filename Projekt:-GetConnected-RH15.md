@@ -14,7 +14,7 @@ Wir entwickeln eine Plattform/App, auf der Locals und Refugees mithilfe einer "G
 **TODO**
 
 ##Codeverwaltung:
-https://github.com/bahrmichael/getconnected
+https://github.com/danielappelt/getconnected
 
 ##Kommunikation:
 https://refugeehacks.slack.com/messages/getconnected/
@@ -91,3 +91,9 @@ Man kann Kommentare zu Leuten schreiben (wie "cooler Typ, weil...")
 * Lautstärke / Benachrichtigungen
 * Hilfe
 * Freunde einladen / vorschlagen
+
+##Mockup
+
+![Home Screen](https://raw.githubusercontent.com/danielappelt/getconnected/master/template_images/Get%20Connected1.jpg)
+
+![Profilbild](https://github.com/danielappelt/getconnected/blob/master/template_images/Get%20Connected%20Profil.jpg?raw=true)
