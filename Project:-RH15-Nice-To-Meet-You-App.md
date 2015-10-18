@@ -11,7 +11,10 @@ tbd
 #### Codeverwaltung: 
 Privates Repository
 #### Kommunikation:
-FacebookGruppe "Nice to meet you App": https://www.facebook.com/groups/1648666195409688/?notif_t=group_added_to_group
+
+* FacebookGruppe "Nice to meet you App": https://www.facebook.com/groups/1648666195409688/?notif_t=group_added_to_group
+* Slack
+
 #### Technologie: 
 C#, JavaScript, Angularjs
 #### Ansprechpartner:
