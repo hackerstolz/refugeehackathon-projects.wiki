@@ -1,9 +1,9 @@
-# Name: Dos Los Lernspiel
+# Name: Deutschlandreise
 ##### Labels: Deutsch Lernen
 #### Status: Gestartet 
 #### Beschreibung:
 Multiple-Choice Übersetzungsspiel auf Grundlage eines Einführungskurses Deutsch (ca 3200 Vokabeln und Sätze)
-
+Spieler 
 Ziel: gamification des Online-Lernens - möglichst viel inGame Lernmotivation
 #### Webseite: 
 www.dos-los.com
@@ -25,10 +25,11 @@ Martin, piratenmartin2012@gmail.com
 #### Ähnliche Projekte:
 \#germanforrefugees
 #### Details:
-- Spiel startet mit x Vokabeln -> Level wird bei yy richtigen Vokabeln in Folge geschafft
-- in neuem Level kommen jeweils x neue Vokabeln hinzu -> viele Level
-- je öfter Vokabeln richtig übersetzt umso seltener werden sie aufgerufen
-- je höher im Level umso mehr Punkte kann Hero erspielen
-- Spiel erhält inGame Rewards (Meilensteine etc.)
+- Spieler reist mit vielen Zwischenstopps (Stationen) durch Deutschland (große Städte, Sehenswürdigkeiten)
+- nächste Station wird erreicht wenn Spieler Ziel des gegenwärtigen Levels erreicht hat (z.B. 10 Vokabeln in Folge richtig übersetzt)
+- im Bildschirmhintergrund jeweils Fotoslideshow von Sehenswürdigkeit oder Stadt
+- je öfter Spieler eine Vokabel fehlerfrei richtig übersetzt umso seltener wird sie aufgerufen
+- je höher im Level umso mehr Punkte kann Spieler erspielen
+- Spieler erhält inGame Rewards (Meilensteine, Wappen für durchgespielte Bundesländer etc.)
 - Bestenliste 
-- Combatmodus mit Freunden mit gleichem Vokabular etc (wer hat nach 20 Minuten spielen mehr Punkte - live Punktestand von Gegnersehen)
+- Combatmodus mit Freunden mit gleichem Vokabular etc (wer hat nach 20 Minuten spielen mehr Punkte - live Punktestand von Gegner sehen)
