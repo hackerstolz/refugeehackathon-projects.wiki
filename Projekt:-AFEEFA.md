@@ -21,8 +21,8 @@ slack, mailinglist
 ruby on rails, html, css, javascript
 
 #### Ansprechpartner:
-Projektkoordination - Felix Schönfeld (felix@afeefa.de)
-Enwicklung & Konzept - Joschka Heinrich (joschka@afeefa.de)
+- Projektkoordination - Felix Schönfeld (felix@afeefa.de)
+- Enwicklung & Konzept - Joschka Heinrich (joschka@afeefa.de)
 
 #### Wir brauchen/ Wir suchen:
 Mitstreiter für Entwicklung, PR, Evaluation, Crowdfunding, redaktionelle Arbeit...
