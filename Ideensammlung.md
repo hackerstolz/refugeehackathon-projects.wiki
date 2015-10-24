@@ -12,7 +12,7 @@ Ideensammlung von noch nicht strukturierten Projekten:
 
 * Flüchtlinge nutzen ihr Mobiltelefon auch dazu ihrer Familie in der Heimat ein Lebenszeichen zu senden. Jedoch reicht ihnen manchmal das geld nicht für eine Sim Karte. Eine app die über bluetooth das Lebenszeichen andere mit überträgt wäre die Lösung. (Patrick)
 
-* Eine App mit lustigen Kultur-Knigge über Deutschland für Flüchtlinge und andersrum für uns. Vll mit nem interaktiven Question&Answer Bereich, wo wir und die Flüchtlinge Fragen im Umgang miteinander schreiben können. (Jochen H.)
+* Eine App mit lustigen Kultur-Knigge über Deutschland für Flüchtlinge und andersrum für uns. Vll mit nem interaktiven Question&Answer Bereich, wo wir und die Flüchtlinge Fragen im Umgang miteinander schreiben können. (Jochen H.) (gibt es doch beides schon: refugee-guide als Knigge und Wefugee als Fragen&Antworten Plattform)
 
 * Die Seite volunteer-planner.org bietet die Möglichkeit Schichtpläne für Helfer in Flüchtlingsunterkünften einzuteilen. Die Seite muss noch ausgebaut werden. Vielleicht könnt ihr nach Rücksprache im Hackathon ein bestimmtes Feature dazuprogrammieren. (Johannes)
 
