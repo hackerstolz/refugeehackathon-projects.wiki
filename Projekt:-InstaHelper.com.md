@@ -1,4 +1,4 @@
-# Name: Instahelpers
+# Name: Instahelper
 ##### Labels: Suche/Finde // Sachmittelbedarfe
 #### Status: Gestartet (Go-Live steht noch an)
 #### Beschreibung:
