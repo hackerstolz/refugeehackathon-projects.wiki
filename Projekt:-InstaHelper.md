@@ -31,6 +31,7 @@ Eine Abgrenzung der Projekte ist [hier](http://refugeehackathon.de/en/projekte/d
 * [People like me](https://github.com/hackerstolz/refugeehackathon-projects/wiki/Projekt:-People-like-me)
 * [Messehallen in Hamburg](https://github.com/hackerstolz/refugeehackathon-projects/wiki/Projekt:-Messehallen-in-Hamburg)
 * [HelpMatcher](./Projekt:-HelpMatcher)
+* [HelpTo] (https://github.com/hackerstolz/refugeehackathon-projects/wiki/Projekt:-HelpTo)
  
  
 #### Details:
