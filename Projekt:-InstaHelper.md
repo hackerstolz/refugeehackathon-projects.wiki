@@ -1,5 +1,5 @@
 # Name: Instahelper
-##### Labels: Suche/Finde // Sachmittelbedarfe
+##### Labels: Kleinanzeigen für Helfer // Suche/Finde // Sachmittelbedarfe
 #### Status: Gestartet (Go-Live steht noch an)
 #### Beschreibung:
 Eine Plattform, die nicht nur den aktuellen Güter- als auch Personalbedarf anzeigt, sondern auch Helfern durch abhaken dieser Listen ermöglicht, aktiv bei der Organisation teilzuhaben. Somit werden dem User vor allem die Bedarfslisten sofort aktualisiert angezeigt.
