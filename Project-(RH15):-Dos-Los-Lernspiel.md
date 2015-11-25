@@ -5,6 +5,8 @@
 Multiple-Choice Übersetzungsspiel auf Grundlage eines Einführungskurses Deutsch (ca 3200 Vokabeln und Sätze)
 
 Ziel: gamification des Online-Lernens - möglichst viel inGame Lernmotivation
+#### Pitch:
+https://youtu.be/9BDsbX4RxI8
 #### Webseite: 
 www.dos-los.com
 #### Codeverwaltung: 
