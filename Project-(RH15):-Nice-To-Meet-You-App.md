@@ -18,7 +18,7 @@ Privates Repository
 #### Technologie: 
 C#, JavaScript, Angularjs
 #### Ansprechpartner:
-Lisa Klumpp: lisaklumpp@gmail.com, Manuel Rauber: manuel.rauber@thinktecture.com
+Manuel Rauber: manuel.rauber@thinktecture.com
 #### Wir brauchen/ Wir suchen:
 -
 #### Ähnliche Projekte:
