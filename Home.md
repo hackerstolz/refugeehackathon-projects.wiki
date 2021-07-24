@@ -18,7 +18,7 @@ Neben den Projekten sind uns folgende Facebook Gruppen und Wikis bekannt, in den
 organisieren:
 * https://www.facebook.com/groups/Techfugees/
 * https://www.facebook.com/groups/nerds4refugees/
-* http://refugeewiki.org/en/Main_Page
+* http://refugeewiki.org/en/Main_Page (outdated)
 
 
 ### Todos:
